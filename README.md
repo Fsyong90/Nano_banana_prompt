@@ -2,6 +2,35 @@
 
 A simple web application to save and manage character prompts for AI comic creation. Perfect for maintaining consistent characters across your AI-generated comics!
 
+## 🌐 Live Demo
+
+You can host this app for free on GitHub Pages! Once set up, you'll have a URL like:
+`https://YOUR-USERNAME.github.io/Nano_banana_prompt/`
+
+### How to Enable GitHub Pages
+
+1. **Merge to main branch**:
+   - Create a Pull Request from `claude/save-character-prompts-4iHYH` to `main`
+   - Merge the PR
+
+2. **Enable GitHub Pages**:
+   - Go to your repository on GitHub
+   - Click on **Settings** tab
+   - Scroll down to **Pages** section (in the left sidebar)
+   - Under **Source**, select:
+     - Branch: `main`
+     - Folder: `/ (root)`
+   - Click **Save**
+
+3. **Wait a few minutes**:
+   - GitHub will build and deploy your site
+   - Your app will be live at `https://YOUR-USERNAME.github.io/Nano_banana_prompt/`
+
+4. **Access your app**:
+   - Visit the URL and bookmark it
+   - You can access it from any device with internet
+   - All data is still stored locally in your browser
+
 ## Features
 
 - **Save Character Prompts**: Store detailed character descriptions with names, prompts, tags, and notes
