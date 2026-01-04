@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nano Banana Pro - Character Prompt Manager</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍌 Nano Banana Pro Character Manager</h1>
+            <p class="subtitle">Save and manage your AI comic character prompts</p>
+        </header>
+
+        <div class="main-content">
+            <!-- Add Character Form -->
+            <section class="form-section">
+                <h2>Add New Character</h2>
+                <form id="characterForm">
+                    <div class="form-group">
+                        <label for="characterName">Character Name *</label>
+                        <input type="text" id="characterName" required placeholder="e.g., Hero Mike">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="characterPrompt">Character Prompt *</label>
+                        <textarea id="characterPrompt" required rows="6" placeholder="Describe your character in detail...&#10;e.g., A young male superhero with short brown hair, blue eyes, wearing a red cape and blue suit, muscular build, confident smile"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="characterTags">Tags (comma-separated)</label>
+                        <input type="text" id="characterTags" placeholder="e.g., hero, male, superhero">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="characterNotes">Notes (optional)</label>
+                        <textarea id="characterNotes" rows="3" placeholder="Additional notes about this character..."></textarea>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Save Character</button>
+                        <button type="button" class="btn btn-secondary" id="clearFormBtn">Clear Form</button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Characters List -->
+            <section class="characters-section">
+                <div class="section-header">
+                    <h2>Saved Characters</h2>
+                    <div class="search-box">
+                        <input type="text" id="searchInput" placeholder="Search characters...">
+                    </div>
+                </div>
+
+                <div id="charactersList" class="characters-list">
+                    <!-- Characters will be dynamically added here -->
+                </div>
+
+                <div id="emptyState" class="empty-state">
+                    <p>No characters saved yet. Add your first character above!</p>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Edit Modal -->
+    <div id="editModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Edit Character</h2>
+                <button class="close-btn" id="closeModal">&times;</button>
+            </div>
+            <form id="editCharacterForm">
+                <input type="hidden" id="editCharacterId">
+
+                <div class="form-group">
+                    <label for="editCharacterName">Character Name *</label>
+                    <input type="text" id="editCharacterName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="editCharacterPrompt">Character Prompt *</label>
+                    <textarea id="editCharacterPrompt" required rows="6"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="editCharacterTags">Tags (comma-separated)</label>
+                    <input type="text" id="editCharacterTags">
+                </div>
+
+                <div class="form-group">
+                    <label for="editCharacterNotes">Notes (optional)</label>
+                    <textarea id="editCharacterNotes" rows="3"></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Update Character</button>
+                    <button type="button" class="btn btn-secondary" id="cancelEditBtn">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
